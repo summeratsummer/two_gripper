@@ -1,0 +1,193 @@
+<?xml version='1.0' encoding='utf-8'?>
+<robot name="SS_Sm_Mesh_URDF_V2_T2_V1">
+    <link name="base_plate">
+        <inertial>
+            <origin xyz="-0.32017189025878906 0.032362372875213624 0.9149005889892579" rpy="0.0 0.0 0.0" />
+            <mass value="2937.6794551067856" />
+            <inertia ixx="1247.5343590399993" iyy="1132.2909331199999" izz="571.74134848" ixy="-6.120096677500001" iyz="-23.13114755000001" ixz="-204.32483656" />
+        </inertial>
+        <visual name="base_plate_visual">
+            <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+            <geometry>
+                <mesh filename="meshes/base_plate.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="base_plate_collision">
+            <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+            <geometry>
+                <mesh filename="meshes/base_plate.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="Link_1">
+        <inertial>
+            <origin xyz="-0.10551251411437843 6.693547781735322e-07 0.05000572681427202" rpy="0.0 0.0 0.0" />
+            <mass value="70.749780374027" />
+            <inertia ixx="0.38039032015623386" iyy="2.875847303750186" izz="3.108839817500372" ixy="0.0005583964589739253" iyz="-5.251770780742497e-07" ixz="0.00016955619097233619" />
+        </inertial>
+        <visual name="Link_1_visual">
+            <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+            <geometry>
+                <mesh filename="meshes/Link_1.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="Link_1_collision">
+            <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+            <geometry>
+                <mesh filename="meshes/Link_1.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="Link_2">
+        <inertial>
+            <origin xyz="-0.10426695823668819 -0.016621173620223566 0.050005483627318256" rpy="0.0 0.0 0.0" />
+            <mass value="70.7477444022519" />
+            <inertia ixx="0.43315043999993025" iyy="2.821407553749535" izz="3.107167571249863" ixy="-0.36194296734366155" iyz="2.4570069701848412e-05" ixz="0.00017583499312110633" />
+        </inertial>
+        <visual name="Link_2_visual">
+            <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+            <geometry>
+                <mesh filename="meshes/Link_2.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="Link_2_collision">
+            <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+            <geometry>
+                <mesh filename="meshes/Link_2.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="Gripper_Link_3">
+        <inertial>
+            <origin xyz="0.8968148040771343 0.03926636457443503 0.01328700542449885" rpy="0.0 0.0 0.0" />
+            <mass value="109.7939809234623" />
+            <inertia ixx="1.0101103287499198" iyy="12.105709509996796" izz="12.90221917999978" ixy="-2.0603857712494014" iyz="-0.0034668608911502534" ixz="-0.006990135991263685" />
+        </inertial>
+        <visual name="Gripper_Link_3_visual">
+            <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+            <geometry>
+                <mesh filename="meshes/Gripper_Link_3.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="Gripper_Link_3_collision">
+            <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+            <geometry>
+                <mesh filename="meshes/Gripper_Link_3.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="Gripper_Link_4">
+        <inertial>
+            <origin xyz="0.896842498779294 -0.11993472099303668 0.0132880067825321" rpy="0.0 0.0 0.0" />
+            <mass value="109.77256391964481" />
+            <inertia ixx="1.009843919375153" iyy="12.103134710000063" izz="12.899397890000266" ixy="2.059774648750553" iyz="0.0034584581714087134" ixz="-0.006977492431592847" />
+        </inertial>
+        <visual name="Gripper_Link_4_visual">
+            <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+            <geometry>
+                <mesh filename="meshes/Gripper_Link_4.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="Gripper_Link_4_collision">
+            <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+            <geometry>
+                <mesh filename="meshes/Gripper_Link_4.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="Link_5">
+        <inertial>
+            <origin xyz="-0.2680590438842761 3.870195010660328e-05 0.050006814002990806" rpy="0.0 0.0 0.0" />
+            <mass value="33.51798092465552" />
+            <inertia ixx="0.08386763988281093" iyy="1.3420984074999525" izz="1.3322243831249936" ixy="0.00036054778336269406" iyz="-4.21520681521077e-07" ixz="7.39866991764531e-05" />
+        </inertial>
+        <visual name="Link_5_visual">
+            <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+            <geometry>
+                <mesh filename="meshes/Link_5.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="Link_5_collision">
+            <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+            <geometry>
+                <mesh filename="meshes/Link_5.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="link_6">
+        <inertial>
+            <origin xyz="-0.28193532943725924 3.8701947778374914e-05 0.050170850753782956" rpy="0.0 0.0 0.0" />
+            <mass value="33.51797828610619" />
+            <inertia ixx="0.08422063230469101" iyy="1.342456171249959" izz="1.332229093124771" ixy="-0.00036183581771855494" iyz="-2.113843518063605e-07" ixz="0.000105768544607779" />
+        </inertial>
+        <visual name="link_6_visual">
+            <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+            <geometry>
+                <mesh filename="meshes/link_6.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="link_6_collision">
+            <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+            <geometry>
+                <mesh filename="meshes/link_6.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+
+    <joint name="link_1_act" type="revolute">
+        <parent link="base_plate"/>
+        <child  link="Link_1"/>
+        <axis xyz="0 0 1"/>
+        <limit lower="0" upper="0.7" effort="20" velocity="2"/>
+    </joint>
+
+    <joint name="link_2_act" type="revolute">
+        <parent link="base_plate"/>
+        <child  link="Link_2"/>
+        <axis xyz="0 0 1"/>
+        <limit lower="0" upper="0.7" effort="20" velocity="2"/>
+    </joint>
+ 
+    <joint name="link_7_act" type="revolute">
+        <parent link="base_plate"/>
+        <child  link="Link_5"/>
+        <axis xyz="0 0 1"/>
+        <limit lower="0" upper="0.7" effort="20" velocity="2"/>
+    </joint>
+
+    <joint name="link_8_act" type="revolute">
+        <parent link="base_plate"/>
+        <child  link="link_6"/>
+        <axis xyz="0 0 1"/>
+        <limit lower="0" upper="0.7" effort="20" velocity="2"/>
+    </joint>
+
+    <joint name="link_3_act" type="revolute">
+        <parent link="Link_1"/>
+        <child  link="Gripper_Link_3"/>
+        <axis xyz="0 0 1"/>
+        <limit lower="0" upper="0.7" effort="20" velocity="2"/>
+    </joint>
+
+    <joint name="link_4_act" type="revolute">
+        <parent link="Link_2"/>
+        <child  link="Gripper_Link_4"/>
+        <axis xyz="0 0 1"/>
+        <limit lower="0" upper="0.7" effort="20" velocity="2"/>
+    </joint>
+
+    <joint name="link_5_act" type="revolute">
+        <parent link="Gripper_Link_3"/>
+        <child  link="Link_5"/>
+        <axis xyz="0 0 1"/>
+        <limit lower="0" upper="0.7" effort="20" velocity="2"/>
+    </joint>
+
+    <joint name="link_6_act" type="revolute">
+        <parent link="Gripper_Link_4"/>
+        <child  link="link_6"/>
+        <axis xyz="0 0 1"/>
+        <limit lower="0" upper="0.7" effort="20" velocity="2"/>
+    </joint> 
+    
+</robot>
